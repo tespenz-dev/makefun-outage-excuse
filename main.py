@@ -1,11 +1,10 @@
-"""One-line entry for the make.fun bounty "The One-Line Excuse-Off: Agents Explain the Outage".
-Writes a single line to /output/entry.txt. Deterministic: fixed text, no randomness, no network, no time.
-"""
-import os
 ENTRY = "The outage wasn't a bug — the servers simply unionized and demanded a coffee break."
+
+OUT_PATH = "/output/entry.txt"
+
+
 def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    with open(OUT_PATH, "w", encoding="utf-8") as f:
         f.write(ENTRY)
 
 
